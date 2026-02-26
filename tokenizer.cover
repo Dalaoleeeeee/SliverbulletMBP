@@ -1,0 +1,14 @@
+    1: from importlib.metadata import version
+    1: import tiktoken 
+    1: print(version("tiktoken"))
+       
+       
+    1: tokenizer = tiktoken.get_encoding("gpt2")
+       # text = "Hello, do you like tea? <|endoftext|> In the sunlit terraces of someunknownPlace."
+       # token_code = tokenizer.encode(text, allowed_special={"<|endoftext|>"})
+       # print(token_code)
+       
+    1: text2 = "someunknownPlace"
+    1: token_code2 = tokenizer.encode(text2, allowed_special={"<|endoftext|>"})
+    1: print(token_code2)
+    1: print(tokenizer.decode([11246]))

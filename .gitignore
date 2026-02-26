@@ -1,0 +1,41 @@
+# 模型权重和训练数据（体积过大）
+data/
+output/
+base_model_215M_local/
+base_model_local/
+your_local_dir/
+
+# Python 虚拟环境（保留自定义代码，排除依赖）
+.venv/bin/
+.venv/include/
+.venv/lib/
+.venv/share/
+.venv/pyvenv.cfg
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器
+.vscode/
+.cursor/
+*.swp
+*.swo
+
+# 日志和追踪
+trace.out
+*.log
+
+# 分布式训练临时文件
+*.lock
+
+# Jupyter
+.ipynb_checkpoints/
